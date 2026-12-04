@@ -145,7 +145,7 @@ Die [native Prüfzusammenfassung für 0.6](docs/NATIVE-VERIFICATION-0.6.0.json) 
 
 ## Weiterer Ausbau
 
-Weitere friedliche Questverzweigungen, ein Bausystem, neue Regionen, umfassende Bewegungs- und Kampfänderungen sowie individuelle Stimmen bleiben Entwicklungsarbeit **an Morrowind**. Die getrennten Realms-/Portal-Garden-Prototypen sind eingestellt; verwendbare Inhalte werden für diese Spielwelt portiert. Unreal-Rendererfunktionen sind durch die Portierung von Büchern oder Spielregeln nicht automatisch in OpenMW vorhanden.
+Weitere friedliche Questverzweigungen, ein Bausystem, neue Regionen, umfassende Bewegungs- und Kampfänderungen sowie individuelle Stimmen bleiben Entwicklungsarbeit **an Morrowind**. Die eigenständigen Prototypen Realms und Portal Garden sind eingestellt. Die [Windows-Vorschau von Portal Garden vom 23. September 2026](https://github.com/Juri-Halveth/halveth-unreal/releases/tag/v0.1.0) dokumentiert den früheren Unreal-Stand. Für OpenMW werden ausgewählte Inhalte wie Bücher und Spielregeln portiert. Funktionen des Unreal-Renderers brauchen eine eigene Umsetzung in OpenMW.
 
 Die [Designübertragung aus New World und weiteren Vorbildern](docs/NEW-WORLD-DESIGN-TRANSFER.md) trennt eigene Morrowind-Funktionen von späteren Ideen und dokumentiert die aktuelle Rechteprüfung. Sie verwendet öffentliche Mechanikbeschreibungen als Anregung. New-World-Quellcode, Texturen, Modelle und Datenbankeinträge sind nicht enthalten.
 
