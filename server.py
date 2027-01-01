@@ -168,8 +168,23 @@ class Companion:
         path = ROOT / 'data' / 'entities.json'
         if not path.exists():
             return
-        for entity in json.loads(path.read_text(encoding='utf-8')):
-            with self.store.connect() as db:
+        entities = json.loads(path.read_text(encoding='utf-8'))
+        with self.store.connect() as db:
+            db.execute('BEGIN IMMEDIATE')
+            for entity in entities:
+                if entity['id'] == 'workshop' and entity.get('source') == 'Genesis starter':
+                    # Only the bundled profile was renamed. Never merge a custom profile.
+                    target = db.execute("SELECT source FROM entities WHERE id='workshop'").fetchone()
+                    if target and target['source'] != 'Genesis starter':
+                        continue
+                    legacy = db.execute(
+                        "SELECT 1 FROM entities WHERE id='rachel' AND name='RACHEL' "
+                        "AND kind='Projektfigur' AND source='Genesis starter'"
+                    ).fetchone()
+                    if legacy:
+                        # Keep original message IDs, timestamps and order, even after a partial upgrade.
+                        db.execute("UPDATE memories SET entity='workshop' WHERE entity='rachel'")
+                        db.execute("DELETE FROM entities WHERE id='rachel'")
                 db.execute('INSERT OR REPLACE INTO entities VALUES(?,?,?,?,?)',
                     (entity['id'],entity['name'],entity['kind'],entity['description'],entity.get('source','HALVETH')))
 
