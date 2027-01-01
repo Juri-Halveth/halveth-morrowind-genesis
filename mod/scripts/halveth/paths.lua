@@ -56,7 +56,7 @@ local function close()
     mode=nil
 end
 local function progressText()
-    local lines={'RACHEL / NEU · IN ARBEIT · ERLEDIGT','',
+    local lines={'WERKSTATT / NEU · IN ARBEIT · ERLEDIGT','',
         'Eine Spur ist ein zusaetzliches Ziel in deiner echten Morrowind-Reise. Originalquests und NPCs bleiben erhalten.',''}
     for _,id in ipairs(ORDER) do
         local route=ROUTES[id]

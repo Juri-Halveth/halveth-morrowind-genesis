@@ -14,10 +14,10 @@
     "source": "Genesis starter"
   },
   {
-    "id": "rachel",
-    "name": "RACHEL",
+    "id": "workshop",
+    "name": "WERKSTATT",
     "kind": "Projektfigur",
-    "description": "Begleitet deine Werkstatt mit Neu, In Arbeit und Erledigt.",
+    "description": "Zeigt den Bearbeitungsstand deiner Aufträge in der Werkstatt.",
     "source": "Genesis starter"
   }
 ]

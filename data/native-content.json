@@ -85,13 +85,13 @@
     {
       "key": "three-supports",
       "title": "HALVETH: A House Needs Three Supports",
-      "author": "Rachel's Workshop Collective",
+      "author": "The Workshop Collective",
       "kind": "Book",
       "skill": "armorer",
       "isScroll": false,
       "pages": [
         {
-          "text": "Rachel's first workbench tilted toward the tide until four Stone were set beneath its corners. Each corner carried its share of the weight, while the earth between them remained open to roots and rain. From that patient square grew the Ground foundations on which the Confluence raised its camps.",
+          "text": "The workshop's first bench tilted toward the tide until four Stone were set beneath its corners. Each corner carried its share of the weight, while the earth between them remained open to roots and rain. From that patient square grew the Ground foundations on which the Confluence raised its camps.",
           "prompt": "What is the cost of one Ground module?",
           "answers": [
             "One Prism Dust",
@@ -101,7 +101,7 @@
           "correct": 2
         },
         {
-          "text": "Once a Ground workbench anchors the settlement, its people can raise a Camp wherever the paths need shelter. Three Timber form its ribs and one Binding Resin binds the crossings. Rachel left the eastern side open to morning warmth, and planted no post where a Glassleaf root already held the soil.",
+          "text": "Once a Ground workbench anchors the settlement, its people can raise a Camp wherever the paths need shelter. Three Timber form its ribs and one Binding Resin binds the crossings. The builders left the eastern side open to morning warmth, and planted no post where a Glassleaf root already held the soil.",
           "prompt": "What must exist before a Camp can be built?",
           "answers": [
             "A completed Ground module",
@@ -191,17 +191,17 @@
       "isScroll": false,
       "pages": [
         {
-          "text": "Scarlet asked that the dew be shared before the common lanterns dimmed. Lucinet wanted the channels measured, so the next dry season would find the gardeners prepared. Rachel set aside a small reserve and listened to both. The council wrote every proposal into its minutes, then placed the decision in the traveler's hands.",
+          "text": "The gardeners asked that the dew be shared before the common lanterns dimmed. Lucinet wanted the channels measured, so the next dry season would find the gardeners prepared. The workshop set aside a small reserve and listened to both. The council wrote every proposal into its minutes, then placed the decision in the traveler's hands.",
           "prompt": "Who proposed measuring the moonwater channels?",
           "answers": [
-            "Scarlet",
+            "Gardeners",
             "Lucinet",
             "The gate's silent lantern"
           ],
           "correct": 2
         },
         {
-          "text": "After the archive was settled, the council returned to Rachel's first foundation. A common camp would welcome the tired; a repair reserve would care for weathered paths; a line of beacons would guide the explorers home. Rachel laid three small stones on the bench, one for each future, and waited for the traveler to choose.",
+          "text": "After the archive was settled, the council returned to the workshop's first foundation. A common camp would welcome the tired; a repair reserve would care for weathered paths; a line of beacons would guide the explorers home. The builder laid three small stones on the bench, one for each future, and waited for the traveler to choose.",
           "prompt": "What would a line of beacons offer the explorers?",
           "answers": [
             "A closed archive",

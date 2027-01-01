@@ -25,7 +25,7 @@ Am 23. September 2026 wurden die von der [offiziellen New-World-Legalseite](http
 
 - **HALVETH / Verständlichkeit:** Reale Spielzustände in einfachen Menüs erklären, etwa bekannte Zutateneffekte, Kosten eines Zaubers oder eine offene Spur.
 - **LUCINET / Verbindung:** Eine gelesene Seite, eine angesprochene Figur und einen betretenen Ort nur dann verbinden, wenn der jeweilige Spielereignis-Eintrag existiert. Fehlender Kontext bleibt offen.
-- **RACHEL / Kontinuität:** Jede eigene Spur zeigt Neu, In Arbeit oder Erledigt. Fortschritt und einmalige Belohnung bleiben im Spielstand gespeichert; wiederholtes Anklicken zählt nicht mehrfach.
+- **WERKSTATT / Kontinuität:** Jede eigene Spur zeigt Neu, In Arbeit oder Erledigt. Fortschritt und einmalige Belohnung bleiben im Spielstand gespeichert; wiederholtes Anklicken zählt nicht mehrfach.
 - **LOKI / Alternativen:** Eine spätere Questvariante muss als eigene, prüfbare Morrowind-Regel implementiert werden. Freier KI-Dialog allein darf keine Originalquest als „gelöst“ ausgeben.
 - **LOVE / Wirkung:** Das vorhandene Heilen und der eigene Lichtfilter schaffen eine freundliche Spieloption und eine andere Stimmung. Ein hübscher Filter ersetzt weder neue Texturen noch neue Animationen.
 
