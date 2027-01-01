@@ -44,7 +44,7 @@ The existing installed appearance adapter supplies head model mappings used by *
 | HALVETH: understandable abilities | Skill, item and spell explanations | Add contextual craft lessons tied to observed practice |
 | LUCINET: connected knowledge | Local lore, book journal, source-bound NPC context | Relate selected quest facts to cited local records |
 | LOKI: alternatives | Conversation alternatives and existing reviewed actions | Implement one authored peaceful quest branch with prerequisites and a save/reload test |
-| RACHEL: continuity | Separate instance/world memory; bounded state observations | Add an in-game intention/task journal with explicit completion events |
+| WORKSHOP: continuity | Separate instance/world memory; bounded state observations | Add an in-game intention/task journal with explicit completion events |
 | LOVE: care and beauty | Native healing spell, owned artwork, existing beauty profile, improved typography | Add a native visual effect with a measured gameplay check |
 | Graphics and characters | Existing third-party heads/hair/textures/shaders | Compare representative races, lighting and animations before another asset package |
 | Movement and combat | Existing engine controls | Prototype one bounded movement mechanic without replacing normal control ownership |
